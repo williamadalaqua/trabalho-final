@@ -1,0 +1,26 @@
+{
+  "name": "trabalho-final",
+  "version": "1.0.0",
+  "description": "unificacao do aprendizado dos modulos",
+  "homepage": "https://github.com/williamadalaqua/trabalho-final#readme",
+  "bugs": {
+    "url": "https://github.com/williamadalaqua/trabalho-final/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/williamadalaqua/trabalho-final.git"
+  },
+  "license": "ISC",
+  "author": "William",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0"
+  }
+}
