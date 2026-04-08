@@ -364,7 +364,7 @@ app.post('/cadastroleitores', estaAutenticado, (requisicao, resposta) => {
 
     const nome = requisicao.body.nome;
     const cpf = requisicao.body.cpf;
-    const telefone = requisicao.body.telefone.telefone;
+    const telefone = requisicao.body.telefone;
     const emprestimo = requisicao.body.emprestimo;
     const devolucao = requisicao.body.devolucao;
     const livro = requisicao.body.livro;
